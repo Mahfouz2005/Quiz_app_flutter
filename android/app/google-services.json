@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "279638844353",
+    "project_id": "quiz-690b8",
+    "storage_bucket": "quiz-690b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279638844353:android:34f5fe7b23d8190bb80540",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app_examen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "279638844353-l5se9b02dhb80ubjmijqtaj43f1la8d9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANGyaJAqfE_kX3G3DZpuPIjD_XudA2fmc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "279638844353-l5se9b02dhb80ubjmijqtaj43f1la8d9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "279638844353-pfa7c9gqbch7oc90guvr5r0ajddbjne5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterAppExamen"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279638844353:android:617ff78efa25f804b80540",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "279638844353-l5se9b02dhb80ubjmijqtaj43f1la8d9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANGyaJAqfE_kX3G3DZpuPIjD_XudA2fmc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "279638844353-l5se9b02dhb80ubjmijqtaj43f1la8d9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "279638844353-pfa7c9gqbch7oc90guvr5r0ajddbjne5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterAppExamen"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
